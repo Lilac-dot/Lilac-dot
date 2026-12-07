@@ -8,8 +8,9 @@
 
 B.Tech ECE student at IIIT Sri City (2024–2028), focused on embedded systems and firmware.
 
-- Wrote the firmware for [Walkman](https://github.com/guthib-iiits/walkman-imagined), an STM32H743 audio player: CS43131 DAC over SAI DMA, MP3/WAV streaming, UC8151D e-paper UI, FatFs on SD and eMMC, USB mass storage (compiles; bring-up on the board is next)
-- Built [DermEdge](https://github.com/Lilac-dot/DermEdge): on-device eczema screening with CLIP in the browser (ONNX Runtime Web) and an ESP32 wristband, tested as a breadboard prototype, that detects scratching from an ADXL345. [Live demo](https://derm-edge.vercel.app)
+- Wrote the [firmware](https://github.com/guthib-iiits/walkman-imagined/tree/main/EP) for **Walkman**, an STM32H743 digital audio player: dual CS43131 DACs over SAI DMA, MP3/WAV streaming with ID3 and seek, crossfade and resume, a UC8151D e-paper UI with partial refresh, FatFs on eMMC and SD, USB mass storage and nPM1300 battery monitoring. Team project
+- Built [DermEdge](https://github.com/Lilac-dot/DermEdge): on-device eczema screening with CLIP in the browser (ONNX Runtime Web) and an ESP32 wristband, tested as a breadboard prototype, that detects scratching from an ADXL345. Telemedicon 2026 grand finalist. [Live demo](https://derm-edge.vercel.app)
+- Built [GroundWatch](https://github.com/Lilac-dot/GroundWatch): seismic intrusion detection on an 8051 (AT89S52). Buried piezos fused with a PIR classify person, digging or animal and locate the zone, using a 4 kHz ISR and an STA/LTA trigger in 256 bytes of RAM. Team project
 - Built an [ESP32 graphics engine](https://github.com/Lilac-dot/ESP32-DMA-Snake-Game) in ESP-IDF with DMA-driven SPI rendering and a custom framebuffer
 - [Edge ML research](https://github.com/Lilac-dot/eczema-detection): INT8 quantization and pruning of 9 CNNs; found a PyTorch qnnpack quantization bug and a workaround
 
@@ -50,9 +51,9 @@ B.Tech ECE student at IIIT Sri City (2024–2028), focused on embedded systems a
 
 ### Currently working on
 
-- **[GroundWatch](https://github.com/Lilac-dot/GroundWatch)**: seismic intrusion detection and localization on an 8052 (AT89S52). Three buried piezos plus PIR, magnetometer and microphone, a 1 ms ISR for feature extraction and a task scheduler. Firmware done, wiring up the hardware now. Team project
+- **[Walkman bring-up](https://github.com/guthib-iiits/walkman-imagined/tree/main/EP)**: the firmware builds (143 KB flash); next is running it on the STM32H743 board, starting with the e-paper, DACs and storage
 - **[DermEdge band](https://github.com/Lilac-dot/DermEdge/tree/main/firmware_dermedge/band)**: taking the ESP32 wristband from breadboard to a wearable prototype, and moving scratch detection to faster ADXL345 sampling
-- **[QCA time-to-digital converter](https://github.com/Lilac-dot/Time-to-Digital-Converter-QCA)**: replicating an IEEE Access 2025 design in QCADesigner. The conventional TDC reproduces; the paper's proposed design doesn't yet, traced to a clock-zone conflict. Team project
+- **[QCA time-to-digital converter](https://github.com/Lilac-dot/Time-to-Digital-Converter-QCA)**: a wide-range asynchronous coarse + fine TDC in QCADesigner (1 ps steps, 1.02 ns range), built on a reproduced IEEE Access 2025 delay-line TDC. Team project
 
 ---
 
